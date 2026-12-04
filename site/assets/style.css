@@ -134,24 +134,6 @@ h3 { font-size: 1.05rem; margin: 0 0 0.5rem; color: var(--text); }
   font-size: 0.85rem;
 }
 
-/* projects */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1rem;
-}
-.card {
-  padding: 1.25rem;
-  background: var(--bg-raised);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  transition: border-color 0.15s, transform 0.15s;
-}
-.card:hover { border-color: var(--accent-deep); transform: translateY(-2px); }
-.card p { color: var(--muted); margin: 0 0 1rem; font-size: 0.9rem; }
-.card h3::before { content: "› "; color: var(--accent); }
-.meta { font-size: 0.75rem; color: var(--accent); opacity: 0.8; }
-
 /* contact */
 .links { list-style: none; padding: 0; margin: 0; }
 .links li { margin: 0.4rem 0; }
