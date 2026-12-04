@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>katalysatorn</title>
+  <meta name="description" content="Personal profile of katalysatorn.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0b12">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><span class="accent">~/</span>katalysatorn</a>
+    <nav>
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="prompt"><span class="accent">katalysatorn@home</span>:<span class="path">~</span>$ whoami</p>
+      <h1>Hi, I'm <span class="accent">katalysatorn</span><span class="cursor" aria-hidden="true">_</span></h1>
+      <p class="lead">
+        Tinkerer, self-hoster and builder of small useful things.
+        <!-- TODO: replace with your own one-liner -->
+      </p>
+      <div class="cta">
+        <a class="btn" href="#projects">./projects</a>
+        <a class="btn ghost" href="#contact">./contact</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2><span class="accent">#</span> about</h2>
+      <p>
+        <!-- TODO: write a short bio -->
+        I run a homelab full of containers, enjoy automating the boring parts of life,
+        and like keeping things simple, fast and self-hosted.
+      </p>
+      <ul class="tags">
+        <li>docker</li>
+        <li>linux</li>
+        <li>self-hosting</li>
+        <li>networking</li>
+        <li>automation</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2><span class="accent">#</span> projects</h2>
+      <div class="grid">
+        <!-- TODO: replace with real projects -->
+        <article class="card">
+          <h3>homelab</h3>
+          <p>A Docker-based home server running media, DNS, auth and monitoring stacks.</p>
+          <span class="meta">docker · compose · traefik</span>
+        </article>
+        <article class="card">
+          <h3>this website</h3>
+          <p>A static profile page served by nginx in a container. No build step, no JavaScript.</p>
+          <span class="meta">html · css · nginx</span>
+        </article>
+        <article class="card">
+          <h3>project three</h3>
+          <p>Describe something you've built, broken or learned from.</p>
+          <span class="meta">tag · tag · tag</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2><span class="accent">#</span> contact</h2>
+      <p>The best ways to reach me:</p>
+      <ul class="links">
+        <!-- TODO: fill in your real links -->
+        <li><span class="accent">&gt;</span> <a href="https://github.com/katalysatorn" rel="me">github.com/katalysatorn</a></li>
+        <li><span class="accent">&gt;</span> <a href="mailto:you@example.com">you@example.com</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 katalysatorn · served from a container</p>
+  </footer>
+</body>
+</html>

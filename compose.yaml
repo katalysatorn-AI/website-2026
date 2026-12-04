@@ -1,0 +1,9 @@
+services:
+  website:
+    build: .
+    image: website:latest
+    container_name: website
+    ports:
+      - 8088:80
+    restart: unless-stopped
+networks: {}
