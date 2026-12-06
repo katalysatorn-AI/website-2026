@@ -1,9 +1,8 @@
 services:
   website:
-    build: .
-    image: website:latest
+    # Published by .github/workflows/docker.yml on every push to main.
+    image: ghcr.io/katalysatorn/website:latest
     container_name: website
     ports:
       - 8088:80
     restart: unless-stopped
-networks: {}
