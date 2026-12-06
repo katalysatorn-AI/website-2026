@@ -7,10 +7,17 @@ Static profile site served by nginx in Docker. Dark mode, Fira Code, purple acce
 ## Run
 
 ```sh
-docker compose up -d --build
+docker compose up -d
 ```
 
-Then open http://localhost:8088.
+Then open http://localhost:8088. This pulls the published image `ghcr.io/katalysatorn/website:latest`.
+To try local changes, build it yourself: `docker build -t website:dev . && docker run --rm -p 8088:80 website:dev`.
+
+## Image
+
+Every push to `main` builds a multi-arch image (amd64, arm64), smoke-tests it and publishes it to
+`ghcr.io/katalysatorn/website` (`latest`, `sha-<short>`, and `X.Y.Z` / `X.Y` for release tags `vX.Y.Z`).
+Pull requests are built and smoke-tested but not published.
 
 ## Edit
 
