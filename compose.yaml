@@ -1,7 +1,7 @@
 services:
   website:
     # Published by .github/workflows/docker.yml on every push to main.
-    image: ghcr.io/katalysatorn/website:latest
+    image: ghcr.io/katalysatorn-ai/website:latest
     container_name: website
     ports:
       - 8088:80
